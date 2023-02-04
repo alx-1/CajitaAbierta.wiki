@@ -10,6 +10,7 @@ Configuration is done through a web portal on the ESP32.
 graph TD;
     Start-->WiFI_found-->Open_Socket_to_server-->Send_data_to_server;
     Start-->WiFI_not_found-->Open_AP_CajitaAbierta-->HTML_Index_WifiConfig-->Start;
+    Start-->ConfigureButton-->Open_AP_CajitaAbierta;
     Open_AP_CajitaAbierta-->HTML_SensorConfig;
     Open_AP_CajitaAbierta-->HTML_Update_firmware;
     HTML_SensorConfig-->PressureSensor;
