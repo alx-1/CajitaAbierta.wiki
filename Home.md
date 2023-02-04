@@ -13,7 +13,7 @@ graph TD;
     Start-->ConfigureButton-->Open_AP_CajitaAbierta;
     Open_AP_CajitaAbierta-->HTML_SensorConfig;
     Open_AP_CajitaAbierta-->HTML_Update_firmware;
-    Open_AP_CajitaAbierta-->HTML_Recording_mode;
+    Open_AP_CajitaAbierta-->HTML_Recording_mode-->Save;
     HTML_SensorConfig-->BreathPressureSensor-->Save;
     HTML_SensorConfig-->Accelerometer_X_Y_Z_TAP-->Save;
     HTML_SensorConfig-->AnalogSensors-->Save;
