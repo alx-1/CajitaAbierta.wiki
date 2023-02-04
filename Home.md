@@ -5,3 +5,11 @@ Sensors are : air pressure (breath pressure), Accelerometer (XYZ angle and accel
 Configuration is done through a web portal on the ESP32.
 
 [Demo with the Lemondrop](https://github.com/alx-1/CajitaAbierta/blob/main/hardware/dude.MOV)
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
