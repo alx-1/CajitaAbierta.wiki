@@ -8,7 +8,7 @@ Configuration is done through a web portal on the ESP32.
 
 ```mermaid
 graph TD;
-    Start-->WiFI found-->Send_data_to_server;
-    Start-->WiFI_not_found;
+    Start-->WiFI_found-->Send_data_to_server;
+    Start-->WiFI_not_found-->Open_AP_CajitaAbierta;
 
 ```
