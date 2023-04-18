@@ -1,6 +1,7 @@
 OTA installation guide
 
 0. In order to upload the [cajita abierta binary ](https://github.com/alx-1/CajitaAbierta/blob/main/software/cajita_abierta/tdlf_cajita_abierta.bin), you will first need to install the OTAWebUpdater.  Once this is done, you can use the cajita abierta OTA accessible in the firmware page of the configuration portal.
+<img src="[https://github.com/favicon.ico"](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/OTAWebUpdater_change_credentials.png) width="48">
 
 1. 
 ![OTAWebUpdater](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/OTAWebUpdater_change_credentials.png)
