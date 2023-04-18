@@ -4,7 +4,7 @@ OTA installation guide
 
 1. You will need to program your Arduino through the serial port with the OTAWebUpdater example found in File -> Examples -> ArduinoOTA -> OTAWebUpdater.  Change the credentials (ssid and password) for your home network. Make sure your home network is 2.4GHz bandwidth as the esp32 does not work with 5GHz.
 
-![OTAWebUpdater](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/OTAWebUpdater_change_credentials.png)
+![OTAWebUpdater](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/OTAWebUpdater_change_credentials.png?50x50)
 
 2.
 ![Serial monitor connected to the network](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/serial_monitor_connected_to_network.png)
