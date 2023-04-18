@@ -2,7 +2,7 @@ OTA installation guide
 
 0. In order to upload the [cajita abierta binary ](https://github.com/alx-1/CajitaAbierta/blob/main/software/cajita_abierta/tdlf_cajita_abierta.bin), you will first need to install the OTAWebUpdater.  Once this is done, you can use the cajita abierta OTA accessible in the firmware page of the configuration portal.
 
-1. You will need to program your Arduino with the OTAWebUpdater example found in File -> Examples -> ArduinoOTA -> OTAWebUpdater.  Change the credentials (ssid and password) for your home network. Make sure your home network is 2.4GHz bandwidth as the esp32 does not work with 5GHz.
+1. You will need to program your Arduino through the serial port with the OTAWebUpdater example found in File -> Examples -> ArduinoOTA -> OTAWebUpdater.  Change the credentials (ssid and password) for your home network. Make sure your home network is 2.4GHz bandwidth as the esp32 does not work with 5GHz.
 ![OTAWebUpdater](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/OTAWebUpdater_change_credentials.png)
 
 2.
