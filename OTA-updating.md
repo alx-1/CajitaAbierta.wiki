@@ -23,10 +23,12 @@ OTA installation guide
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/tdlf_cajita_abierta_binary.png" width="50%" height="50%">
 
 
+
 6. Find and upload the binary file from your computer.
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/web_updating.png" width="50%" height="50%">
 
 
-7.
+
+7. Success in the serial monitor, you can connect to the 'cajita abierta' portal in about 2 minutes and start configuring it 
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/serial_monitor_upload_success.png" width="50%" height="50%">
 
