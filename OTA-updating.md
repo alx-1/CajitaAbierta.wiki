@@ -7,12 +7,13 @@ OTA installation guide
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/OTAWebUpdater_change_credentials.png" width="50%" height="50%">
 
 2.
-![Serial monitor connected to the network](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/serial_monitor_connected_to_network.png | width="5000")
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/serial_monitor_connected_to_network.png" width="50%" height="50%">
 
 3. Note the IP address and enter it as an address on your browser which also needs to be logged in to the same network ('link' in my case).
 
-![Open address from browser](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/open_address_from_browser.png)
+![Open address from browser]
+<img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/open_address_from_browser.png" width="50%" height="50%">
+
 
 4. The user and passord is 'admin' 
 ![Login](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/login_to_the_esp32.png)
