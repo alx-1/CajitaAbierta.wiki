@@ -4,7 +4,7 @@ Sensors are : air pressure (breath pressure), Accelerometer (XYZ angle and accel
 
 Configuration is done through a web portal on the ESP32.
 
-HOWTO : ['Over The Air' (OTA) updating of the binary file](https://github.com/alx-1/CajitaAbierta/wiki/OTA-updating)
+HOWTO : ['Over The Air' (OTA) updating](https://github.com/alx-1/CajitaAbierta/wiki/OTA-updating)
 
 [Demo with the Lemondrop](https://github.com/alx-1/CajitaAbierta/blob/main/hardware/dude.MOV)
 
