@@ -11,19 +11,26 @@ OTA installation guide
 
 3. Note the IP address and enter it as an address on your browser which also needs to be logged in to the same network ('link' in my case).
 
-![Open address from browser]
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/open_address_from_browser.png" width="50%" height="50%">
 
 
 4. The user and passord is 'admin' 
-![Login](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/login_to_the_esp32.png)
+
+<img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/login_to_the_esp32.png" width="50%" height="50%">
+
 
 5.
-![The tdlf cajita abierta binary file](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/tdlf_cajita_abierta_binary.png)
+![The tdlf cajita abierta binary file]
+<img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/tdlf_cajita_abierta_binary.png" width="50%" height="50%">
+
 
 6. Find and upload the binary file from your computer.
 
-![Web updating](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/web_updating.png)
+![Web updating]
+<img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/web_updating.png" width="50%" height="50%">
+
 
 6.
-![Serial monitor upload success](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/serial_monitor_upload_success.png)
+![Serial monitor upload success]
+<img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/serial_monitor_upload_success.png" width="50%" height="50%">
+
