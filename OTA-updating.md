@@ -8,7 +8,8 @@ OTA installation guide
 2.
 ![Serial monitor connected to the network](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/serial_monitor_connected_to_network.png)
 
-3. Note the IP address and enter it as an address on your browser which also needs to be logged in to the same network.
+3. Note the IP address and enter it as an address on your browser which also needs to be logged in to the same network ('link' in my case).
+
 ![Open address from browser](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/open_address_from_browser.png)
 
 4. The user and passord is 'admin' 
