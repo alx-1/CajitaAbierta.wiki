@@ -19,7 +19,8 @@ OTA installation guide
 5.
 ![The tdlf cajita abierta binary file](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/tdlf_cajita_abierta_binary.png)
 
-6. 
+6. Find and upload the binary file from your computer.
+
 ![Web updating](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/web_updating.png)
 
 6.
