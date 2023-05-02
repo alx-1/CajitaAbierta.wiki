@@ -4,8 +4,10 @@ Sensors are : air pressure (breath pressure), Accelerometer (XYZ angle and accel
 
 Configuration is done through a web portal on the ESP32.
 
-HOWTO : ['Over The Air' (OTA) updating](https://github.com/alx-1/CajitaAbierta/wiki/OTA-updating)
-[Sending data to software](https://github.com/alx-1/CajitaAbierta/wiki/Sending-data-to-other-software-through-Chataigne-(hydra,-puredata,-ossia))
+HOWTOS 
+['Over The Air' (OTA) updating](https://github.com/alx-1/CajitaAbierta/wiki/OTA-updating)
+
+[Sending data to Hydra, PureData, ossia score](https://github.com/alx-1/CajitaAbierta/wiki/Sending-data-to-other-software-through-Chataigne-(hydra,-puredata,-ossia))
 
 [Demo with the Lemondrop](https://github.com/alx-1/CajitaAbierta/blob/main/hardware/dude.MOV)
 
