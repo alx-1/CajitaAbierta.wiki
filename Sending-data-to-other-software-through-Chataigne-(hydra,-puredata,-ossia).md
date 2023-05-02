@@ -8,7 +8,7 @@
 
 6.1 In Hydra : https://github.com/ojack/hydra-osc
 
-6.2 In PureData : (WIP) receive messages on 
+6.2 In PureData : (WIP) receive messages on the specified port
 
 6.3 In ossia score, set your osc module to receive on the specified port
 
