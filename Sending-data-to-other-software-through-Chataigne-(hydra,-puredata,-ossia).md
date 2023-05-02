@@ -5,3 +5,4 @@
 3. Open Chataigne and open the example.
 4. Click on the osc object, this will bring up the inspector on the right.  Ensure that the incoming and sending arrows are enabled. ![chataigne osc](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/chataigne_osc.png)
 5. Set the port number to send UDP to the software of your choice (Hydra, puredata, ossia, etc) ![chataigne set UDP port](https://github.com/alx-1/CajitaAbierta/blob/main/media/images/chataigne_inspector.png)
+6. In Hydra : 
