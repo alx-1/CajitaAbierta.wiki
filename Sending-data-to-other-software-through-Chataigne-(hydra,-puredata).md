@@ -13,7 +13,7 @@
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/chataigne_inspector.png" width="50%" height="50%">
 
 
-6.1 In Hydra : https://github.com/ojack/hydra-osc
+6.1 Follow these instructions for Hydra : https://github.com/ojack/hydra-osc
 
 6.2 In PureData : (WIP) receive messages on the specified port
 
