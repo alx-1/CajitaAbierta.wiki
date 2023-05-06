@@ -9,7 +9,7 @@ Configuration is done through a web portal on the ESP32.
 
 ['Over The Air' (OTA) updating](https://github.com/alx-1/CajitaAbierta/wiki/OTA-updating)
 
-[Sending data to Hydra, PureData, ossia score](https://github.com/alx-1/CajitaAbierta/wiki/Sending-data-to-other-software-through-Chataigne-(hydra,-puredata))
+[Sending data to Hydra, PureData](https://github.com/alx-1/CajitaAbierta/wiki/Sending-data-to-other-software-through-Chataigne-(hydra,-puredata))
 
 [Sending data to ossia]((https://github.com/alx-1/CajitaAbierta/wiki/Sending-data-to-ossia))
 
