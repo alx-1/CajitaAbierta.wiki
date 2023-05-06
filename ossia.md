@@ -7,7 +7,7 @@
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/ossia_osc_learn.png" width="50%" height="50%">
 
 3. Click on the message you want to monitor. 
-<video src="https://youtu.be/M-UGgRgDBiI">Monitoring the data in ossia</video>
+<video src="https://youtu.be/M-UGgRgDBiI">Monitoring the data in ossia</video>[Monitoring data into ossia](https://youtu.be/M-UGgRgDBiI)
 
 Es importante recuerdar de abrir ossia _después​_ del discubrimento del servidor mDNS en chataigne. Si no, la cajita va a connectarse a ossia para enviar datos pero su puerto de config de mDNS no puede recibir datos.  Creo que va a cambiar pero ya es la solución.
 Abrir chataigne (gimnasiodearte.noisette) Eligir el puerto que quieres en la salida. Necesito ser el mismo que la del entrada OSC de ossia.
