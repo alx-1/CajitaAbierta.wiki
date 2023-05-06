@@ -11,7 +11,8 @@ Configuration is done through a web portal on the ESP32.
 
 [Sending data to Hydra, PureData](https://github.com/alx-1/CajitaAbierta/wiki/Sending-data-to-other-software-through-Chataigne-(hydra,-puredata))
 
-[Sending data to ossia]((https://github.com/alx-1/CajitaAbierta/wiki/Sending-data-to-ossia))
+[Sending data to ossia](https://github.com/alx-1/CajitaAbierta/wiki/ossia)
+
 
 [Demo with the Lemondrop](https://github.com/alx-1/CajitaAbierta/blob/main/hardware/dude.MOV)
 
