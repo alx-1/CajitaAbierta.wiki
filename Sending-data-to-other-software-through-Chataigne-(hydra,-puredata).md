@@ -1,4 +1,4 @@
-# How do I send the sensor data to Hydra/PureData/ossia ?
+# How do I send the sensor data to Hydra/PureData ?
 
 1. Install [Chataigne](https://benjamin.kuperberg.fr/chataigne/en), a free/Libre cross platform modular interface that we will use to receive data from the Cajita Abierta.
 
@@ -11,7 +11,6 @@
 
 5. Set the port number to send UDP to the software of your choice (Hydra, puredata, ossia, etc) 
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/chataigne_inspector.png" width="50%" height="50%">
-
 
 
 6.1 In Hydra : https://github.com/ojack/hydra-osc
