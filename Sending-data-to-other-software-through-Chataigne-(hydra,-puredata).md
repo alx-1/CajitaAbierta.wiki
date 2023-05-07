@@ -15,6 +15,11 @@
 
 6.1 Follow these instructions for Hydra : https://github.com/ojack/hydra-osc
 
+Run this code in the hydra browser window : [Hydra code](https://github.com/alx-1/CajitaAbierta/blob/main/software/examples/hydra/hydra_osc)
+
+<img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/hydra.png" width="50%" height="50%">
+
+
 6.2 In PureData : (WIP) receive messages on the specified port
 
 
