@@ -2,7 +2,7 @@
 
 ## ESP32-based sensor board for capturing live sensor data and playback
 
-Sensors implemented so far : Air pressure (breath pressure), Accelerometer (XYZ angle and acceleration on the three axis), Analog sensors inputs, this list is extendable.
+Sensors implemented so far : Air pressure (breath pressure), Accelerometer (XYZ angle and acceleration on the three axis), Analog sensors inputs (extendable).
 
 # HOWTOS 
 
