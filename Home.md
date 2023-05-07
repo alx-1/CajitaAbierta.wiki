@@ -1,6 +1,6 @@
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/cajita_abierta_01.JPG" width="50%" height="50%">
 
-## ESP32 based sensor board for live midi interface or recording sensor data and playing it back.
+## ESP32 based sensor board for live midi interface or recording sensor data and playback.
 
 Sensors : air pressure (breath pressure), Accelerometer (XYZ angle and acceleration on the three axis), 4 analog sensor inputs (extendable)
 
