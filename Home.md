@@ -4,8 +4,6 @@
 
 Sensors : air pressure (breath pressure), Accelerometer (XYZ angle and acceleration on the three axis), 4 analog sensor inputs (extendable)
 
-Configuration is done through a web portal on the ESP32.
-
 # HOWTOS 
 
 [Opening and using the configuration portal ](https://youtu.be/AjAz8ywMxI4)
