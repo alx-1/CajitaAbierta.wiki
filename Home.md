@@ -6,6 +6,7 @@ Configuration is done through a web portal on the ESP32.
 
 # HOWTOS 
 
+[Opening and using the configuration portal ](https://youtu.be/AjAz8ywMxI4)
 
 ['Over The Air' (OTA) updating](https://github.com/alx-1/CajitaAbierta/wiki/OTA-updating)
 
