@@ -9,7 +9,7 @@
 4. Click on the osc object, this will bring up the inspector on the right.  Ensure that the incoming and sending arrows are enabled.
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/chataigne_osc.png" width="50%" height="50%">
 
-5. Set the port number to send UDP to the software of your choice (Hydra, puredata, ossia, etc) 
+5. Set the port number to send UDP to the software of your choice (Hydra, puredata, etc) 
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/chataigne_inspector.png" width="50%" height="50%">
 
 
