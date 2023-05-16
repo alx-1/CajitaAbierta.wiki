@@ -1,6 +1,6 @@
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/cajita_abierta_01.JPG" width="50%" height="50%">
 
-## ESP32-based sensor board for capturing live sensor data and playback
+## ESP32-based sensor and actuator board for capturing live sensor data and playback, controlling lights and motors.
 
 Sensors implemented so far : Air pressure (breath pressure), Accelerometer (XYZ angle and acceleration on the three axis), breathing sensors, Analog sensors inputs such as light and Carbon Monoxide (extendable). 
 
