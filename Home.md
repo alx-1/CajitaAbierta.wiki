@@ -4,6 +4,8 @@
 
 Sensors implemented so far : Air pressure (breath pressure), Accelerometer (XYZ angle and acceleration on the three axis), breathing sensors, Analog sensors inputs such as light and Carbon Monoxide (extendable). 
 
+Can send data to : Hydra, Chataigne, ossia, touchoscserver and the Technologies de la fête server module.
+
 
 # HOWTOS 
 
