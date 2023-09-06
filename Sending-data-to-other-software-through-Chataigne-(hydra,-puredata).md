@@ -14,6 +14,8 @@
 
 Windows specific info : Install the Bonjour client for windows from this site ! https://support.apple.com/kb/DL999?locale=fr_FR
 
+Also, your Firewall rules might prevent UDP connections on the port. 
+
 6.1 Follow these instructions for Hydra : https://github.com/ojack/hydra-osc
 
 Run this code in the hydra browser window : [Hydra code](https://github.com/alx-1/CajitaAbierta/blob/main/software/examples/hydra/hydra_osc)
