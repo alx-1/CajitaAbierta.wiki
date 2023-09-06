@@ -12,6 +12,7 @@
 5. Set the port number to send UDP to the software of your choice (Hydra, puredata, etc) 
 <img src="https://github.com/alx-1/CajitaAbierta/blob/main/media/images/chataigne_inspector.png" width="50%" height="50%">
 
+Windows specific info : Install the Bonjour client for windows from this site ! https://support.apple.com/kb/DL999?locale=fr_FR
 
 6.1 Follow these instructions for Hydra : https://github.com/ojack/hydra-osc
 
