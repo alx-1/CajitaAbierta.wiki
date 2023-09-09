@@ -1,4 +1,4 @@
-01. Power on the CajitaAbierta and wait until you get the 'connect to the cajitaAbierta http://192.168.1.1' message on the screen.
+01. Power on the CajitaAbierta and wait until you get the 'connect to the cajitaAbierta http://192.168.1.1 message on the screen.
 
 02. Open your network preferences (phone or computer) and connect to the cajitaAbierta access point.
 
