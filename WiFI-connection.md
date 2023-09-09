@@ -6,3 +6,7 @@
 
 04. Enter your WiFI credentials, your access point name and password. Press 'save' and then 'submit'.
 
+You can follow the [configuration video](https://www.youtube.com/watch?v=AjAz8ywMxI4).  
+
+** Note that 5G routers do not work with the cajitaAbierta 
+
