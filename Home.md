@@ -9,6 +9,8 @@ Can send data to : Hydra, Chataigne, ossia, touchoscserver and the Technologies 
 
 # HOWTOS 
 
+[Connecting to the CajitaAbierta for the first time]
+
 [Opening and using the configuration portal ](https://youtu.be/AjAz8ywMxI4)
 
 ['Over The Air' (OTA) updating](https://github.com/alx-1/CajitaAbierta/wiki/OTA-updating)
