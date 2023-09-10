@@ -9,7 +9,7 @@ Can send data to : Hydra, Chataigne, ossia, touchoscserver and the Technologies 
 
 # HOWTOS 
 
-[Connecting to the CajitaAbierta for the first time]
+[Connecting to the CajitaAbierta for the first time] https://github.com/alx-1/CajitaAbierta/wiki/WiFI-connection
 
 [Opening and using the configuration portal ](https://youtu.be/AjAz8ywMxI4)
 
