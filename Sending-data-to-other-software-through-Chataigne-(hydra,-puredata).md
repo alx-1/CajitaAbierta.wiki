@@ -16,6 +16,8 @@
 
 Also, your Firewall rules might prevent UDP connections on the port. 
 
+Also, recreate the OSC socket on chataigne as disconnecting a previous connection will prevent new connections to it
+
 6.1 Follow these instructions for Hydra : https://github.com/ojack/hydra-osc
 
 Run this code in the hydra browser window : [Hydra code](https://github.com/alx-1/CajitaAbierta/blob/main/software/examples/hydra/hydra_osc)
