@@ -1,4 +1,4 @@
-00. Get your router's ssid (name) and it's password, make sure it is on.
+00. Get your router's ssid (name) and it's password, make sure it is on (and not a 5G access point!).
 
 01. Power on the CajitaAbierta and wait until you get the 'connect to the cajitaAbierta http://192.168.1.1 message on the screen.
 
